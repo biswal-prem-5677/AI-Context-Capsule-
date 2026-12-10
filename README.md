@@ -1,3 +1,5 @@
+<p align="center"><img src="https://raw.githubusercontent.com/biswal-prem-5677/AI-Context-Capsule-/main/assets/banner.svg" alt="Context Capsule" width="100%"/></p>
+
 # Context Capsule
 
 Context Capsule is a Chrome extension and small web dashboard that lets a user move an AI conversation from ChatGPT, Claude, or Gemini without reconstructing the project context by hand.
